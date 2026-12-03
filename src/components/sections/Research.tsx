@@ -25,6 +25,11 @@ export function Research() {
                       Unpublished
                     </span>
                   )}
+                  {project.status === "in-progress" && (
+                    <span className="rounded-full bg-foreground/5 px-2.5 py-0.5 text-xs font-medium text-muted">
+                      Publication Pending
+                    </span>
+                  )}
                   <span className="rounded-full bg-foreground/5 px-2.5 py-0.5 text-xs font-medium text-muted">
                     {project.year}
                   </span>
